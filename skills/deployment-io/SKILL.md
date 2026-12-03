@@ -111,7 +111,7 @@ Tasks burn the user's Anthropic/Bedrock budget — typical runs use 50k–500k t
   - `repository_url`: `git remote get-url origin` (or the URL the user names).
   - `branch`: the base branch to work from. Detect the default with `git symbolic-ref refs/remotes/origin/HEAD | sed 's@^refs/remotes/origin/@@'`, or use the branch the user names.
 - **model** (optional): omit unless the user specifies. Server falls back to the org's configured default (typically `"sonnet"`). Explicit values: `"haiku"` (cheaper, simpler tasks), `"sonnet"` (balanced), `"opus"` (harder refactors).
-- **max_turns** (optional): omit unless the user has a reason. Server default is 30, which fits most tasks. Raise to 50–80 explicitly for large refactors; lower to 10–15 for tightly-scoped edits.
+- **max_turns** (optional): omit unless the user has a reason. Server default is 100, which fits most tasks. Raise it (up to 200) for large refactors; lower it only for tightly-scoped edits.
 - **token_budget** (optional): don't set this unless the user explicitly asks for a cost ceiling (0 = uncapped).
 
 ### Writing the task description
