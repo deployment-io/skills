@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/a5169280-8237-4dcb-8f7d-5c86c10ccfbc
 
 | Skill | Description |
 |---|---|
-| [`deployment-io`](./skills/deployment-io/SKILL.md) | Deploy web services and static sites, read logs, manage environments. |
+| [`deployment-io`](./skills/deployment-io/SKILL.md) | Deploy web services and static sites, read logs, manage environments, and hand coding work to an agent as a Task that opens pull requests. |
 
 ## Install
 
